@@ -1,0 +1,30 @@
+{
+  "pipeline": "FeLoBAL scientific pipeline + corrected labels / QA",
+  "input_txt": "/home/shzhang/FeLoBALs/final_model/FeLoBAL_fourclass_training.txt",
+  "input_sha256": "162aab9adede820852e0db7b60fa729108554ca8ab2f3e444a996d6c94d598a7",
+  "feature_variant": "baseline_40",
+  "source_split_policy": {
+    "grouping": "SOURCE_GROUP_ID",
+    "force_train_if_source_spectra_gt": 10,
+    "all_spectra_of_forced_source_stay_together": true
+  },
+  "note": "Labels updated after visual inspection of earlier models; new scores are not a strictly blind, independent benchmark. Do not compare scores directly across different labels/splits.",
+  "input_rows": 5003,
+  "input_class_counts": {
+    "0": 2000,
+    "1": 1000,
+    "2": 1500,
+    "3": 503
+  },
+  "duplicated_spectrum_names": 0,
+  "conflicting_spectrum_names": 0,
+  "conflicting_rows": 0,
+  "conflict_policy": "exclude",
+  "effective_rows": 5003,
+  "effective_class_counts": {
+    "0": 2000,
+    "1": 1000,
+    "2": 1500,
+    "3": 503
+  }
+}
